@@ -379,5 +379,33 @@
         "ace"
       ]
     }
+  },
+  {
+    "id": "f4b8fc60-0e9a-4fb6-8e1b-f40d56f442c0",
+    "key": "feet-elevated-push-up",
+    "name": "Flexão de Braços com Pés Elevados",
+    "anatomyFile": "feet-elevated-push-up-anatomy.json",
+    "migration": "20261202151500_feet_elevated_push_up",
+    "previous": {
+      "id": "f4b8fc60-0e9a-4fb6-8e1b-f40d56f442c0",
+      "name": "Flexão de Braços com Pés Elevados",
+      "family": "Musculação tradicional — peito",
+      "groups": [
+        "RESISTANCE",
+        "CALISTHENICS"
+      ],
+      "primary": [
+        "CHEST"
+      ],
+      "secondary": [
+        "TRICEPS",
+        "SHOULDERS",
+        "CORE"
+      ],
+      "sourceIds": [
+        "press",
+        "ace"
+      ]
+    }
   }
 ]
