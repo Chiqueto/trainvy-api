@@ -407,5 +407,33 @@
         "ace"
       ]
     }
+  },
+  {
+    "id": "36ed79fa-48ce-40f9-8f78-7e84aa9db1e7",
+    "key": "dumbbell-pullover",
+    "name": "Pullover com Halter",
+    "anatomyFile": "dumbbell-pullover-anatomy.json",
+    "migration": "20261202154500_dumbbell_pullover",
+    "previous": {
+      "id": "36ed79fa-48ce-40f9-8f78-7e84aa9db1e7",
+      "name": "Pullover com Halter",
+      "family": "Musculação tradicional — peito",
+      "groups": [
+        "RESISTANCE"
+      ],
+      "primary": [
+        "CHEST",
+        "BACK"
+      ],
+      "secondary": [
+        "TRICEPS",
+        "CORE"
+      ],
+      "sourceIds": [
+        "press",
+        "ace"
+      ],
+      "notes": "Extensão do ombro com cotovelos quase fixos; participação relativa de peitoral e dorsal varia com técnica e amplitude."
+    }
   }
 ]

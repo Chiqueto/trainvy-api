@@ -1,0 +1,263 @@
+{
+  "version": "2026-12-02.3d.1",
+  "reviewedAt": "2026-12-02T15:45:00.000Z",
+  "variant": "Extensão bilateral de ombro em decúbito dorsal ao longo de banco plano com um halter vertical sustentado pelas duas mãos e cotovelos levemente flexionados.",
+  "aliases": [
+    "pullover com halter",
+    "pullover com halteres",
+    "pullover reto com halter",
+    "dumbbell pullover",
+    "supine dumbbell pullover"
+  ],
+  "participants": [
+    {
+      "id": "PECTORALIS_MAJOR",
+      "label": "Peitoral maior",
+      "muscleGroup": "CHEST",
+      "role": "PRIMARY",
+      "aliases": [
+        "peitoral",
+        "peito"
+      ],
+      "regions": [
+        {
+          "id": "STERNOCOSTAL",
+          "label": "Porção esternocostal do peitoral",
+          "aliases": [
+            "peitoral médio e inferior"
+          ]
+        },
+        {
+          "id": "CLAVICULAR",
+          "label": "Porção clavicular do peitoral",
+          "aliases": [
+            "peitoral superior"
+          ]
+        }
+      ],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY",
+        "PULLOVER_EMG",
+        "PULLOVER_BENCH_COMP"
+      ]
+    },
+    {
+      "id": "LATISSIMUS_DORSI",
+      "label": "Latíssimo do dorso",
+      "muscleGroup": "BACK",
+      "role": "PRIMARY",
+      "aliases": [
+        "dorsal",
+        "costas"
+      ],
+      "regions": [],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY",
+        "PULLOVER_EMG",
+        "PULLOVER_BENCH_COMP"
+      ]
+    },
+    {
+      "id": "TERES_MAJOR",
+      "label": "Redondo maior",
+      "muscleGroup": "BACK",
+      "role": "SECONDARY",
+      "aliases": [
+        "extensores do ombro"
+      ],
+      "regions": [],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY"
+      ]
+    },
+    {
+      "id": "SERRATUS_ANTERIOR",
+      "label": "Serrátil anterior",
+      "muscleGroup": "BACK",
+      "role": "SECONDARY",
+      "aliases": [
+        "serrátil",
+        "controle escapular"
+      ],
+      "regions": [],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY"
+      ]
+    },
+    {
+      "id": "TRICEPS_BRACHII",
+      "label": "Tríceps braquial",
+      "muscleGroup": "TRICEPS",
+      "role": "SECONDARY",
+      "aliases": [
+        "tríceps"
+      ],
+      "regions": [
+        {
+          "id": "LONG_HEAD",
+          "label": "Cabeça longa do tríceps",
+          "aliases": []
+        },
+        {
+          "id": "LATERAL_HEAD",
+          "label": "Cabeça lateral do tríceps",
+          "aliases": []
+        },
+        {
+          "id": "MEDIAL_HEAD",
+          "label": "Cabeça medial do tríceps",
+          "aliases": []
+        }
+      ],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY",
+        "PULLOVER_BENCH_COMP"
+      ]
+    },
+    {
+      "id": "DELTOID_POSTERIOR",
+      "label": "Deltoide posterior",
+      "muscleGroup": "SHOULDERS",
+      "role": "SECONDARY",
+      "aliases": [
+        "ombro posterior"
+      ],
+      "regions": [
+        {
+          "id": "POSTERIOR",
+          "label": "Porção posterior do deltoide",
+          "aliases": []
+        }
+      ],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY",
+        "PULLOVER_BENCH_COMP"
+      ]
+    },
+    {
+      "id": "DELTOID_ANTERIOR",
+      "label": "Deltoide anterior",
+      "muscleGroup": "SHOULDERS",
+      "role": "SECONDARY",
+      "aliases": [
+        "ombro anterior"
+      ],
+      "regions": [
+        {
+          "id": "ANTERIOR",
+          "label": "Porção anterior do deltoide",
+          "aliases": []
+        }
+      ],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY",
+        "PULLOVER_BENCH_COMP"
+      ]
+    },
+    {
+      "id": "RECTUS_ABDOMINIS",
+      "label": "Reto abdominal",
+      "muscleGroup": "CORE",
+      "role": "SECONDARY",
+      "aliases": [
+        "abdômen"
+      ],
+      "regions": [],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY"
+      ]
+    },
+    {
+      "id": "EXTERNAL_OBLIQUE",
+      "label": "Oblíquo externo",
+      "muscleGroup": "CORE",
+      "role": "SECONDARY",
+      "aliases": [
+        "abdômen",
+        "oblíquos"
+      ],
+      "regions": [],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY"
+      ]
+    },
+    {
+      "id": "FLEXOR_DIGITORUM_SUPERFICIALIS",
+      "label": "Flexor superficial dos dedos",
+      "muscleGroup": "FOREARMS",
+      "role": "SECONDARY",
+      "aliases": [
+        "punho"
+      ],
+      "regions": [],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY"
+      ]
+    },
+    {
+      "id": "FLEXOR_CARPI_ULNARIS",
+      "label": "Flexor ulnar do carpo",
+      "muscleGroup": "FOREARMS",
+      "role": "SECONDARY",
+      "aliases": [
+        "punho"
+      ],
+      "regions": [],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY"
+      ]
+    },
+    {
+      "id": "EXTENSOR_CARPI_RADIALIS_BREVIS",
+      "label": "Extensor radial curto do carpo",
+      "muscleGroup": "FOREARMS",
+      "role": "SECONDARY",
+      "aliases": [
+        "punho"
+      ],
+      "regions": [],
+      "emphasizedRegionIds": [],
+      "sourceIds": [
+        "ANATOMY"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ANATOMY",
+      "title": "OpenStax Anatomy and Physiology 2e: Muscles of the Pectoral Girdle and Upper Limbs",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+      "limitation": "Referência anatômica para extensão do ombro, estabilização escapular, cotovelo, tronco e punho; não mede EMG desta variação."
+    },
+    {
+      "id": "PULLOVER_EMG",
+      "title": "Marchetti e Uchida (2011) — Effects of the pullover exercise on the pectoralis major and latissimus dorsi muscles as evaluated by EMG",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21975179/",
+      "limitation": "Avalia pullover com barra livre em banco plano (n = 8, 30% da massa corporal), observando maior amplitude EMG no peitoral maior em relação ao latíssimo do dorso; usa barra e amostra pequena, não halter nem medida de hipertrofia."
+    },
+    {
+      "id": "PULLOVER_BENCH_COMP",
+      "title": "Campos e da Silva (2014) — Comparison of electromyographic activity during the bench press and barbell pullover exercises",
+      "url": "https://www.scielo.br/j/motriz/a/jbfGfJrRsXbfc9BrfXgVSPy/",
+      "limitation": "Compara EMG entre supino reto e pullover com barra (DOI 10.1590/S1980-65742014000200010), registrando participação conjunta de peitoral maior (porções esternocostal e clavicular), cabeça longa do tríceps, deltoide anterior/posterior e latíssimo do dorso; executado com barra."
+    }
+  ],
+  "notes": "Execução ilustrativa em decúbito dorsal ao longo do banco plano, pés firmes no chão e um halter sustentado pelas duas mãos sob a cabeça superior, com cotovelos em leve flexão fixa (~18°). Peitoral maior e latíssimo do dorso atuam em conjunto na extensão do ombro a partir da flexão acima da cabeça; em estudos com barra livre (Marchetti e Uchida, 2011; Campos e da Silva, 2014), o peitoral maior apresentou destaque relativo importante, mas há evidência limitada em EMG direta comparando halter, variação transversal e amplitude individual. Cabeça longa do tríceps, redondo maior, serrátil anterior, deltoide posterior/anterior, abdômen e estabilizadores do punho atuam como sinergistas/estabilizadores. As cores são categorias ilustrativas sem medição de EMG ou esforço.",
+  "instructions": {
+    "description": "Pullover bilateral deitado ao longo de banco plano com um halter sustentado pelas duas mãos, realizando extensão do ombro com leve flexão fixa dos cotovelos.",
+    "setup": "Deite-se no banco com cabeça, costas e quadril apoiados e plante os pés firmes no chão. Segure um halter na vertical apoiando as duas palmas sob a parte superior da carga, braços acima da parte alta do peito e cotovelos levemente flexionados.",
+    "execution": "Mantenha o abdômen contraído para evitar que a lombar arqueie e conduza o halter em arco controlado para trás da cabeça até um alongamento confortável dos ombros. Faça uma pausa breve e retorne pela mesma trajetória até acima do peito.",
+    "tips": "Preserve a leve flexão fixa dos cotovelos durante todo o arco, sem transformar o movimento em tríceps testa. Limite a descida à mobilidade confortável dos ombros e controle a caixa torácica. As cores indicam participação muscular ilustrativa, sem medição de EMG."
+  }
+}

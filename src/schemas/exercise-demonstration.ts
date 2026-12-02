@@ -17,6 +17,7 @@ export const AnimationKeySchema = z.enum([
   "kneeling-push-up",
   "elevated-push-up",
   "feet-elevated-push-up",
+  "dumbbell-pullover",
   "preacher-curl",
   "high-supinated-bent-row",
   "yates-row",
